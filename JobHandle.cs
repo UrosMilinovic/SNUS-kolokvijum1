@@ -1,0 +1,20 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace SNUS_kolokvijum1
+{
+    public class JobHandle
+    {
+        public Guid Id { get; set; }
+        public Task<int> Result { get; set; }
+
+        public JobHandle(Guid id, Task<int> result)
+        {
+            Id = id;
+            Result = result;
+        }
+    }
+}
